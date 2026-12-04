@@ -63,6 +63,16 @@ My strongest areas are **Python and Unity**. I build Telegram workflows, connect
 
 **[Start a conversation → @iArvin0](https://t.me/iArvin0)**
 
+## Featured game — Superintendent Simulator
+
+[![Superintendent Simulator: actual lamp repair gameplay](https://img.itch.zone/aW1nLzMzMjg0NTI5LnBuZw==/original/lgE270.png)](https://github.com/iArvin0/SuperintendentSimulator-Demo)
+
+A solo-developed first-person maintenance game built with Unity. Clean shared spaces, repair faults and help residents across a free five-day demo.
+
+**[Explore the project →](https://github.com/iArvin0/SuperintendentSimulator-Demo)** · **[Download free on itch.io →](https://iarvin0.itch.io/superintendent-simulator)** · [Gameplay teaser](https://youtu.be/cwkjnXq1-HU)
+
+`Unity` · `C#` · `URP` · `Windows`
+
 ## Selected work
 
 ### 01 / Exchange-rate-BOT
