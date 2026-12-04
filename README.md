@@ -1,14 +1,14 @@
+<p align="center">
+  <img src="./iarvin0-banner.png" width="100%" alt="iArvin0 — Python and Unity developer. Bots, automation and interactive experiences." />
+</p>
+
 <div align="center">
 
-# Arvin · iArvin0
-### Python & Unity Developer
+**Open to freelance projects** · Python tools, Telegram bots & Unity prototypes
 
-**Telegram bots & automation · API integrations · Interactive game systems**
-
-[Explore my projects](https://github.com/iArvin0?tab=repositories) · [Discuss a project on Telegram](https://t.me/iArvin0)
+**[Let’s build your next project →](https://t.me/iArvin0)** · [Explore my work](#selected-work)
 
 </div>
-
 
 <details>
 <summary><strong>فارسی — معرفی، نمونه‌کارها و همکاری</strong></summary>
@@ -66,45 +66,56 @@ My strongest areas are **Python and Unity**. I build Telegram workflows, connect
 ## Selected work
 
 ### 01 / Exchange-rate-BOT
-**Market data, translated into a simple conversation**
 
-A Persian Telegram bot that retrieves cryptocurrency prices from the Nobitex API. Users can send a currency name or an amount to see conversions, buy/sell quotes and 24-hour market statistics. Includes Persian-number parsing, short-lived caching and API fallback handling.
+[![Exchange-rate-BOT project overview: Nobitex API, Persian input and market statistics](./exchange-rate-card.svg)](https://github.com/iArvin0/Exchange-rate-BOT)
 
-`Python` · `pyTelegramBotAPI` · `REST API` · `Input Parsing`
+A Persian Telegram bot for cryptocurrency prices, amount conversions, buy/sell quotes and 24-hour market statistics using the Nobitex API. Includes Persian-number parsing, short-lived caching and API fallback handling.
 
-[Explore the repository →](https://github.com/iArvin0/Exchange-rate-BOT)
+`Python` · `pyTelegramBotAPI` · `REST API` · `Input parsing`
+
+[View code & documentation →](https://github.com/iArvin0/Exchange-rate-BOT)
 
 ### 02 / MahHesab
-**Personal finance, inside Telegram**
 
-Track income and expenses, manage multiple accounts, set category budgets and review monthly spending. Includes Persian and English menus, SQLite persistence and CSV export.
+[![MahHesab project overview: income, expenses, budgets and monthly reports](./mahhesab-card.svg)](https://github.com/iArvin0/MahHesab)
+
+A personal finance Telegram bot with Persian and English menus. Tracks income and expenses, manages multiple accounts and category budgets, and provides monthly reports and CSV export.
 
 `Python` · `python-telegram-bot` · `SQLite` · `Docker Compose`
 
-[Explore MahHesab →](https://github.com/iArvin0/MahHesab)
+[View code & documentation →](https://github.com/iArvin0/MahHesab)
 
 ### 03 / Forest Homestead
-**A Unity gameplay portfolio project**
 
-A third-person resource-gathering, crafting and building game. Features include interactive objects, resource progression, objectives, menus and save/load functionality.
+[![Actual Forest Homestead gameplay: lumber mill and forest environment](https://github.com/iArvin0/ForestHomestead/raw/main/Screenshots/02-lumber-mill.png)](https://github.com/iArvin0/ForestHomestead)
 
-`Unity` · `C#` · `URP` · `Gameplay Systems`
+A third-person resource-gathering, crafting and building game. Features interactive objects, resource progression, objectives, menus and save/load functionality. The image above is an actual gameplay screenshot.
 
-[View the project & screenshots →](https://github.com/iArvin0/ForestHomestead)
+`Unity` · `C#` · `URP` · `Gameplay systems`
+
+[View project & screenshots →](https://github.com/iArvin0/ForestHomestead)
 
 ## Skills & background
 
-- **Main focus:** Python and Unity.
-- **Working knowledge:** C# and C++.
-- **Basic familiarity:** Blender.
-- **Education:** Computer Software Engineering undergraduate.
+![Tools: Python, Unity, C sharp, C plus plus and Blender](./skills-strip.svg)
+
+| Focus | Background |
+| :--- | :--- |
+| **Python & Unity** | Main development focus |
+| **C# & C++** | Intermediate working knowledge |
+| **Blender** | Basic familiarity |
+| **Education** | Computer Software Engineering undergraduate |
 
 ---
 
 <div align="center">
 
-**Have an idea worth building?**
+### Let’s build your next project
 
-[Contact me on Telegram](https://t.me/iArvin0) · [Browse all public projects](https://github.com/iArvin0?tab=repositories)
+Tell me what you need, what it should do and when you need it.
+
+**[Discuss your project on Telegram →](https://t.me/iArvin0)**
+
+[Browse all public repositories](https://github.com/iArvin0?tab=repositories)
 
 </div>
