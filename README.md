@@ -31,7 +31,7 @@
 
 **[MahHesab](https://github.com/iArvin0/MahHesab)** — ربات مدیریت درآمد و هزینه با حساب‌های متعدد، بودجه‌بندی، گزارش ماهانه و خروجی CSV؛ با منوی فارسی و انگلیسی.
 
-**[Forest Homestead](https://github.com/iArvin0/ForestHomestead)** — نمونه‌کار یونیتی با جمع‌آوری منابع، ساخت‌وساز، تعامل با محیط، مأموریت و ذخیره و بارگذاری.
+**[Superintendent Simulator](https://github.com/iArvin0/SuperintendentSimulator-Demo)** — بازی شبیه‌ساز سرایداری با نظافت، تعمیرات، سفارش وسایل و درخواست ساکنان؛ دموی رایگان پنج‌روزهٔ ویندوز در [itch.io](https://iarvin0.itch.io/superintendent-simulator) منتشر شده است.
 
 ### مهارت‌ها
 
@@ -63,16 +63,6 @@ My strongest areas are **Python and Unity**. I build Telegram workflows, connect
 
 **[Start a conversation → @iArvin0](https://t.me/iArvin0)**
 
-## Featured game — Superintendent Simulator
-
-[![Superintendent Simulator: actual lamp repair gameplay](https://img.itch.zone/aW1nLzMzMjg0NTI5LnBuZw==/original/lgE270.png)](https://github.com/iArvin0/SuperintendentSimulator-Demo)
-
-A solo-developed first-person maintenance game built with Unity. Clean shared spaces, repair faults and help residents across a free five-day demo.
-
-**[Explore the project →](https://github.com/iArvin0/SuperintendentSimulator-Demo)** · **[Download free on itch.io →](https://iarvin0.itch.io/superintendent-simulator)** · [Gameplay teaser](https://youtu.be/cwkjnXq1-HU)
-
-`Unity` · `C#` · `URP` · `Windows`
-
 ## Selected work
 
 ### 01 / Exchange-rate-BOT
@@ -95,15 +85,15 @@ A personal finance Telegram bot with Persian and English menus. Tracks income an
 
 [View code & documentation →](https://github.com/iArvin0/MahHesab)
 
-### 03 / Forest Homestead
+### 03 / Superintendent Simulator
 
-[![Actual Forest Homestead gameplay: lumber mill and forest environment](https://github.com/iArvin0/ForestHomestead/raw/main/Screenshots/02-lumber-mill.png)](https://github.com/iArvin0/ForestHomestead)
+[![Superintendent Simulator — free five-day demo](https://github.com/iArvin0/SuperintendentSimulator-Demo/raw/main/riverside-noticeboard-banner.png)](https://github.com/iArvin0/SuperintendentSimulator-Demo)
 
-A third-person resource-gathering, crafting and building game. Features interactive objects, resource progression, objectives, menus and save/load functionality. The image above is an actual gameplay screenshot.
+A solo-developed first-person maintenance game built with Unity. Clean shared spaces, repair faults, order supplies and respond to residents across five in-game days. The free Windows demo is now available.
 
 `Unity` · `C#` · `URP` · `Gameplay systems`
 
-[View project & screenshots →](https://github.com/iArvin0/ForestHomestead)
+**[Explore the project →](https://github.com/iArvin0/SuperintendentSimulator-Demo)** · **[Download free →](https://iarvin0.itch.io/superintendent-simulator)** · [Watch the teaser](https://youtu.be/cwkjnXq1-HU)
 
 ## Skills & background
 
