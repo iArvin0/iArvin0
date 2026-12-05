@@ -77,7 +77,7 @@ A Persian Telegram bot for cryptocurrency prices, amount conversions, buy/sell q
 
 ### 02 / MahHesab
 
-[![MahHesab project overview: income, expenses, budgets and monthly reports](./mahhesab-card.svg)](https://github.com/iArvin0/MahHesab)
+[![MahHesab project overview: income, expenses, budgets and monthly reports](./mahhesab-card.svg?v=2)](https://github.com/iArvin0/MahHesab)
 
 A personal finance Telegram bot with Persian and English menus. Tracks income and expenses, manages multiple accounts and category budgets, and provides monthly reports and CSV export.
 
