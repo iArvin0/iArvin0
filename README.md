@@ -67,7 +67,7 @@ My strongest areas are **Python and Unity**. I build Telegram workflows, connect
 
 ### 01 / Exchange-rate-BOT
 
-[![Exchange-rate-BOT project overview: Nobitex API, Persian input and market statistics](./exchange-rate-card.svg?v=2)](https://github.com/iArvin0/Exchange-rate-BOT)
+[![Exchange-rate-BOT project overview: Nobitex API, Persian input and market statistics](https://raw.githubusercontent.com/iArvin0/iArvin0/827b88ec35e796dddfa7494164fcc83891c599f1/exchange-rate-card.svg)](https://github.com/iArvin0/Exchange-rate-BOT)
 
 A Persian Telegram bot for cryptocurrency prices, amount conversions, buy/sell quotes and 24-hour market statistics using the Nobitex API. Includes Persian-number parsing, short-lived caching and API fallback handling.
 
