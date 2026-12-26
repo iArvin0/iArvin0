@@ -87,7 +87,7 @@ A personal finance Telegram bot with Persian and English menus. Tracks income an
 
 ### 03 / Superintendent Simulator
 
-[![Superintendent Simulator — free five-day demo](https://github.com/iArvin0/SuperintendentSimulator-Demo/raw/main/riverside-noticeboard-banner.png)](https://github.com/iArvin0/SuperintendentSimulator-Demo)
+[![Superintendent Simulator — free five-day demo](https://img.itch.zone/aW1nLzM0OTQ5NzA2LnBuZw==/original/lEXKeS.png)](https://github.com/iArvin0/SuperintendentSimulator-Demo)
 
 A solo-developed first-person maintenance game built with Unity. Clean shared spaces, repair faults, order supplies and respond to residents across five in-game days. The free Windows demo is now available.
 
